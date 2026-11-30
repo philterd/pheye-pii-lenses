@@ -97,3 +97,5 @@ A lens marked `status: "coming-soon"` still renders on the catalog (with a diffe
 The catalog files in this repository (the lens `.md` files, schema, and scripts) are licensed under [Apache 2.0](LICENSE), and contributions to them are accepted under the same license. The `license` field in each lens describes the model, not the catalog file.
 
 Every commit in a pull request must be signed off under the [Developer Certificate of Origin](https://developercertificate.org/), certifying that you have the right to submit it. Add the sign-off with `git commit -s`. To sign off commits you have already made, run `git rebase --signoff main` and force-push your branch. A check on each pull request enforces this.
+
+Before your pull request can be merged, you also need to sign the [Philterd Individual Contributor License Agreement](https://github.com/philterd/.github/blob/cla-v1/CLA.md). A bot comments on your first pull request with how to sign; one signature covers every Philterd repository.
